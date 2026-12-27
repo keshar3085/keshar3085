@@ -1,11 +1,11 @@
 
  <div align="center">
 
-# Hi, I'm Keshar Sahu 👋
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=30&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Keshar+Sahu+%F0%9F%91%8B;B.Tech+CSE+(Data+Science)+Student)](https://git.io/typing-svg)
 
-### B.Tech CSE (Data Science) | AI/ML & Data Science
-
-[Portfolio](https://portfolio-pro-lsv2.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/keshar-sahu-6710452a2/) · [Email](mailto:kesharsahu3085@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-pro-lsv2.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/keshar-sahu-6710452a2/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kesharsahu3085@gmail.com)
 
 </div>
 
